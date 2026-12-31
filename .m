@@ -1,1 +1,31 @@
-So the admin dashboard will have a pin that if I enter and open then I will see upload note book after I upload I can add pictures to the note book and add Readme.after I upload to the live website victims will be able to download the book and read it and if they want to dm me I will put my number in the .env and also when i am uploading the book to the website I can set a price for it or for free if it has a price and the victim tap on it will direct the victime to my dm on whatapp and then when the victim pays I will go into the admin dashboard and then see a message saying a victim wants to buy a book when I click already paid it will download the boon to the victim whatapp number so the victim will put his number in when tapping on the buy the book and if I tap on not buy then it will reject the victim and makw the html very nice so that it can be attractive and also if I make it free makw sure that the victim will download it straightforward.so now create the files
+{
+  "name": "efootball-empire-dominator",
+  "version": "9.9.9",
+  "description": "🔥 Ultimate eFootball Phishing Engine - Real Konami Coins + 99+ Players",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.10",
+    "mongoose": "^7.6.0",
+    "express-session": "^1.18.0",
+    "adminjs": "^7.0.1",
+    "adminjs-express": "^5.0.1",
+    "adminjs-mongoose": "^5.0.1",
+    "request": "^2.88.2",
+    "dotenv": "^16.3.1",
+    "crypto-js": "^4.1.1",
+    "node-fetch": "^2.6.7",
+    "concurrently": "^8.2.0",
+    "ws": "^8.14.2"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "keywords": ["phishing", "efootball", "konami", "free coins", "99 players"],
+  "author": "MR. Offensive",
+  "license": "SEE LICENSE IN LICENSE.txt"
+}
