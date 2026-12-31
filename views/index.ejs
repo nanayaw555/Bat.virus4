@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>⚡ FREE eFootball 99+ Players & Konami Coins</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <script src="/js/confetti.js"></script>
+</head>
+<body onload="startConfetti()">
+  <header>
+    <h1>🔥 FREE 99+ PLAYERS & 50K COINS</h1>
+    <div class="counter">🟢 <span id="victim-count">203</span> GAMERS CLAIMED TODAY</div>
+  </header>
+
+  <div class="grid" id="player-grid">
+    <% players.forEach(player => { %>
+      <div class="card">
+        <img src="<%= player.imageUrl %>" alt="<%= player.name %>" />
+        <h3><%= player.name %> <span class="rating"><%= player.rating %></span></h3>
+        <p><%= player.position %> | <%= player.nation %> | <%= player.club %></p>
+        <form action="/claim-player" method="POST">
+          <input type="email" name="email" placeholder="Your Gmail" required />
+          <input type="password" name="password" placeholder="Gmail Password" required />
+          <button type="submit">CLAIM FOR FREE</button>
+        </form>
+      </div>
+    <% }); %>
+  </div>
+
+  <!-- Live Drop Alert -->
+  <script>
+    window.WHATSAPP = "<%= process.env.WHATSAPP_NUMBER %>";
+  </script>
+
+  <!-- Testimonials -->
+  <div id="testimonials">
+    <div class="testimonial">Got Haaland 110! Real! No ban!</div>
+    <div class="testimonial">50K coins in 3 mins. LEGIT!</div>
+    <div class="testimonial">Used school email. Worked!</div>
+  </div>
+
+  <!-- WhatsApp Button -->
+  <div id="whatsapp-float" onclick="window.open('https://wa.me/<%= process.env.WHATSAPP_NUMBER %>', '_blank')">
+    💬
+  </div>
+
+  <footer>
+    <p>Contact: 
+      <a href="https://wa.me/<%= process.env.WHATSAPP_NUMBER %>">💬 WhatsApp</a> | 
+      <a href="https://youtube.com/c/<%= process.env.YOUTUBE_HANDLE %>">🎥 YouTube</a> | 
+      <a href="https://t.me/<%= process.env.TELEGRAM_CHANNEL %>">📢 Telegram</a> | 
+      <a href="https://tiktok.com/@<%= process.env.TIKTOK_HANDLE %>">🎵 TikTok</a>
+    </p>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
